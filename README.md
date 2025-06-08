@@ -9,7 +9,7 @@ This project addresses a multi-class image classification problem with a collect
 
 ## Requirements to Run the Code
 
-The project is developed using Python and requires a number of libraries including-
+This project is developed in Python and uses several key libraries for data preprocessing, model training, and visualization. The required libraries include:
 - os
 - numpy
 - pandas
@@ -18,12 +18,13 @@ The project is developed using Python and requires a number of libraries includi
 - Pillow
 - seaborn 
 
-You can use this command on bash to install the required libraries:
+You can install these packages using pip. For example:
 ```
-pip install numpy pandas scikit-learn matplotlib Pillow
+pip install numpy pandas
+pip install scikit-learn matplotlib Pillow seaborn
 ```
 
-The project is set up to function well on available cloud platforms such as Google Colab and Kaggle.
+The code is designed to run smoothly on cloud-based platforms such as Google Colab and Kaggle, which often come pre-installed with most of these libraries, making setup straightforward and accessible.
 
 ## Instruction on How to Train / Validate Your Model
 
