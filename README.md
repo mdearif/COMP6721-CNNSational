@@ -16,7 +16,8 @@ This project is developed in Python and uses several key libraries for data prep
 - scikit-learn
 - matplotlib
 - Pillow
-- seaborn 
+- seaborn
+- joblib
 
 You can install these packages using pip. For example:
 ```
