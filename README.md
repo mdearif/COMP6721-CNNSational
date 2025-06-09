@@ -1,4 +1,4 @@
-# COMP6721-CNNSational
+# COMP6721 CNN-sational
 
 ## Venue Classification using different models
 In this project, we analyze supervised and semi-supervised learning approaches for image classification. The task is to categorize multiple venue images into one of these three categories: Museum, Library, and Shopping Mall. The objective is to evaluate the performance of supervised and semi-supervised learning techniques using conventional machine learning models. We implement a comparison of Random Forests, Support Vector Machines (SVM), and a semi-supervised Decision Tree using pseudo-labeling.
