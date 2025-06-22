@@ -48,7 +48,7 @@ Verify that the test dataset is in the correct preprocessing format and is loade
 
 Upon execution, the notebooks will produce validation accuracy, precision, recall, F1-score and confusion matrix to visualize the predicted output.
 
-## Source Code Package in Scikit-learn
+## Source Code Package
 
 Scikit-learn is used to implement these three models- SVM, Random Forest, and semi-supervised Decision Tree and PyTorch is used to implement the CNN model. No external frameworks are used by any of the models. The source code is divided into four major Python notebooks, each addressing a distinct modeling method or input format:
 - [Random_SVM_RGB.ipynb](https://github.com/mdearif/COMP6721-CNNSational/blob/main/FirstPhase/Random_SVM_RGB.ipynb): Uses RGB picture data to construct both SVM and Random Forest classifiers.
